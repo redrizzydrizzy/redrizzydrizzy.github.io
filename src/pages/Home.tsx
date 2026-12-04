@@ -57,7 +57,7 @@ export function Home() {
 
                             <p>
                                 <span>Contributions:</span> <br></br>
-                                ✦ Funded the website you see now.
+                                ✦ Prompt engineering.
                             </p>
                         </div>
                     </div>
@@ -72,7 +72,7 @@ export function Home() {
                             <p>
                                 <span>Contributions:</span> <br></br>
                                 ✦ Trained StemaSeer's machine learning model. <br></br>
-                                ✦ Prompt engineering.
+                                ✦ Funded the website you see now.
                             </p>
                         </div>
                     </div>
@@ -87,7 +87,7 @@ export function Home() {
                             <p>
                                 <span>Contributions:</span> <br></br>
                                 ✦ Introduced NASA HUNCH to the CIS shop. <br></br>
-                                ✦ Created the fault injector used for the system.
+                                ✦ Created the telemetry simulation.
                             </p>
                         </div>
                     </div>
