@@ -36,10 +36,11 @@ export function Layout() {
 
                 <nav id="header_links_container">
                     <h2><Link to="/" state={{ scrollTo: "page_one" }}>Introduction</Link></h2>
+                    {/* 
                     <h2><Link to="/timeline" state={{ scrollTo: "page_one" }}>Timeline</Link></h2>
-                    {/* pages will be added / filled out as needed */}
+                    pages will be added / filled out as needed 
                     <h2>WIP 1</h2>
-                    <h2>WIP 2</h2>
+                    <h2>WIP 2</h2> */}
                     <h2><a href="https://nasahunch.com/projects/sft-2026-27-llaso-project-4-ai-predictive-maintenance-for-lunar-robots-n77o9n3o27fhozkq28jootsy" target="_blank">NASA HUNCH</a></h2>
                 </nav>
 
@@ -72,6 +73,7 @@ export function Layout() {
                                 <p><Link to="/timeline" state={{ scrollTo: "page_four" }}>✦ Presentation</Link></p> {/* competition & post-presentation (?) */}
                             </div>
 
+                            {/* 
                             <div>
                                 <h2>Category</h2>
                                 <p><a>✦ Link</a></p>
@@ -87,6 +89,7 @@ export function Layout() {
                                 <p><a>✦ Link</a></p>
                                 <p><a>✦ Link</a></p>
                             </div>
+                            */}
                         </nav>
 
                         <div id="footnote"><h2>© 2026 StemaSeer — CIS students of Tri-County RVTHS</h2></div>
