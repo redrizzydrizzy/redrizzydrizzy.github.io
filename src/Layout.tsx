@@ -65,15 +65,16 @@ export function Layout() {
                                 <p><Link to="/" state={{ scrollTo: "page_two" }}>✦ Significance</Link></p>
                             </div>
 
+                            {/* 
                             <div>
                                 <h2><Link to="/timeline" state={{ scrollTo: "page_one" }}>Timeline</Link></h2>
-                                <p><Link to="/timeline" state={{ scrollTo: "page_one" }}>✦ Initialization</Link></p> {/* pre-PDR */}
-                                <p><Link to="/timeline" state={{ scrollTo: "page_two" }}>✦ PDR Period</Link></p> {/* PDR - CDR */}
-                                <p><Link to="/timeline" state={{ scrollTo: "page_three" }}>✦ CDR Period</Link></p> {/* CDR - presentation */}
-                                <p><Link to="/timeline" state={{ scrollTo: "page_four" }}>✦ Presentation</Link></p> {/* competition & post-presentation (?) */}
+                                <p><Link to="/timeline" state={{ scrollTo: "page_one" }}>✦ Initialization</Link></p>
+                                <p><Link to="/timeline" state={{ scrollTo: "page_two" }}>✦ PDR Period</Link></p> 
+                                <p><Link to="/timeline" state={{ scrollTo: "page_three" }}>✦ CDR Period</Link></p>
+                                <p><Link to="/timeline" state={{ scrollTo: "page_four" }}>✦ Presentation</Link></p>
                             </div>
 
-                            {/* 
+                            
                             <div>
                                 <h2>Category</h2>
                                 <p><a>✦ Link</a></p>
