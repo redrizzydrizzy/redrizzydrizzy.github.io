@@ -173,8 +173,9 @@ main {
     #description {
         display: flex;
         flex-direction: column;
+        justify-content: center;
 
-        min-height: 70vh;
+        height: 70vh;
         width: 27.5vw;
 
         text-align: center;
@@ -264,7 +265,7 @@ main {
 
             border-bottom: black 1px solid;
 
-            object-position: center;
+            object-position: 50% 15%;
             object-fit: cover;
         }
         

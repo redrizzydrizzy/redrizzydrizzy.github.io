@@ -53,7 +53,7 @@ export function Layout() {
                     <section id="footer">
                         <div id="description">
                             <h2>StemaSeer</h2>
-                            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo.</p>
+                            <p>Using telemetry data that it constantly updates straight from the rover's components and outside variables (such as the quality of the terrain, or the temperature outside of the rover), StemaSeer classifies rovers based on their healthiness (time–to–failure) and, if needed, sends them back to a garage where they would receive repairs. By doing so, with some scaling, entire fleets can continue to run without constant human supervision.</p>
                         </div>
 
                         <nav>
