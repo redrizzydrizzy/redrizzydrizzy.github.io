@@ -99,10 +99,9 @@ header {
         align-items: center;
 
         height: 75%;
-        max-width: 40%;
+        width: 40%;
 
         h2 {
-            margin-left: 4vw;
             color: gray;
             font-family: var(--default-font);
         }
@@ -463,7 +462,7 @@ main {
         align-items: center;
 
         height: 90%;
-        max-width: 50%;
+        width: 50%;
 
         margin-left: 2.5vw;
 
@@ -472,7 +471,6 @@ main {
 
             padding-left: 1.75em;
             border-left: 4px solid gray;
-            margin-left: 7.5vw;
 
             h2 {
                 color: lightgray;
